@@ -1,25 +1,25 @@
 class Tgk < Formula
   desc "Test gatekeeper: limit how many test runs of each group execute at once on your machine"
   homepage "https://github.com/heynemann/tgk-rs"
-  version "0.2.2"
+  version "0.2.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/heynemann/tgk-rs/releases/download/v0.2.2/tgk-aarch64-apple-darwin.tar.xz"
-      sha256 "7663bbbd5a4f1b714888c0dd83b335d7137d6aa1414c2f64d50b9aa7fc6307e9"
+      url "https://github.com/heynemann/tgk-rs/releases/download/v0.2.3/tgk-aarch64-apple-darwin.tar.xz"
+      sha256 "b44ee189f248415b9f86faa734f4b7c2dfa2548c91f65d6fddde9a422a30d822"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/heynemann/tgk-rs/releases/download/v0.2.2/tgk-x86_64-apple-darwin.tar.xz"
-      sha256 "04bb60b8ed60c8550feb5286ad3695056d23f518edb42b503c5220d42f2c3182"
+      url "https://github.com/heynemann/tgk-rs/releases/download/v0.2.3/tgk-x86_64-apple-darwin.tar.xz"
+      sha256 "818d21fdc438f55faffc742cc38e8bc29ff640704b30dc07211c2cb4394b5a28"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/heynemann/tgk-rs/releases/download/v0.2.2/tgk-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "7e047a1709067df69b16fc4b340188c850431cbea28810c7bb35bbdce9d428f8"
+      url "https://github.com/heynemann/tgk-rs/releases/download/v0.2.3/tgk-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "6ad420af6cb9bc596f404e472fe6f1627344baf7c28aa25d976226959443204a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/heynemann/tgk-rs/releases/download/v0.2.2/tgk-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "803e837ad168a944d77762d653feecba03ee69adfc01b867ddc36161dee62077"
+      url "https://github.com/heynemann/tgk-rs/releases/download/v0.2.3/tgk-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "898eb577026e1f077b26a26f682eb71575a7580266f1a3516218cacb0604d47a"
     end
   end
   license "MIT"
