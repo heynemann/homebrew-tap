@@ -5,23 +5,23 @@ class Tgk < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/heynemann/tgk-rs/releases/download/v0.3.0/tgk-aarch64-apple-darwin.tar.xz"
-      sha256 "c9705110107b6006f926c1d870c74b0d97a14c09368c6bdd1d284364c25e2912"
+      url "https://github.com/heynemann/tgk-rs/releases/download/v0.3.1/tgk-aarch64-apple-darwin.tar.xz"
+      sha256 "6f09fad92a614886c30bdb295ceba8d8ae1ca7abdcb9d9d368b49b90b00c3857"
     end
     on_intel do
-      url "https://github.com/heynemann/tgk-rs/releases/download/v0.3.0/tgk-x86_64-apple-darwin.tar.xz"
-      sha256 "9ea294dd5db4184c0ad55d1dad2f5e4bcdb07b014184493d5d6f77524dd25431"
+      url "https://github.com/heynemann/tgk-rs/releases/download/v0.3.1/tgk-x86_64-apple-darwin.tar.xz"
+      sha256 "3b6cbc34bd78f8e1622a1a87cabb5a41f843f6f70bca0b6d97affe7c800e55ac"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/heynemann/tgk-rs/releases/download/v0.3.0/tgk-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "1b2c906ee5c1fe6f603e9b74a6a7d5c9f3afbea148fb4fc1d4295f2c3e910eb9"
+      url "https://github.com/heynemann/tgk-rs/releases/download/v0.3.1/tgk-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "4759210850a7b1089c3cdd2a9c4105e2fa978ec7d5a4d3a3ac616623c2a40bcc"
     end
     on_intel do
-      url "https://github.com/heynemann/tgk-rs/releases/download/v0.3.0/tgk-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "5d4220b6286811d633878f0a1b99d3a7cabe2ac47e94037ef7159f3de9a853c1"
+      url "https://github.com/heynemann/tgk-rs/releases/download/v0.3.1/tgk-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "0f5478442bc26f59256a1221cecdd13d1d2cf6cb9241744cca0acc728fc8228f"
     end
   end
 
